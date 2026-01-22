@@ -1,0 +1,129 @@
+
+ body{
+    background-color: black;
+ }
+.my-navbar{
+    background-color: rgba(39, 39, 39, 0.611);
+ }
+ .banner{
+  height: 120px;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+ }
+ .banner img {
+  width: 100%;
+  height: 100%;
+  object-fit:fill;
+  display: block;
+}
+.banner-text{
+  position: absolute;
+  color: white;
+  transform: translateY(-50%);
+  top: 50%;
+  left: 45%;
+  font-family:Reggae One,sans-serif;
+  font-size: 45px;
+}
+.navbar .nav-item .nav-link{
+  color: azure;
+  font-family:Reggae One,sans-serif;
+}
+.navbar .navbar-brand{
+  color: white;
+  font-family:Reggae One,sans-serif;
+}
+.secheadings{
+  margin: 60px;
+  text-align: center;
+}
+.secheadings h2{
+    color: white;
+  font-family:Reggae One,sans-serif;
+  padding-top: 5px;
+  display: inline-block;
+  font-size: 45px;
+  position: relative;
+  /* transition: font-size  02s ease; */
+   transition: transform 02s ease;
+}
+.secheadings h2::after{
+ content: "";
+ position: absolute;
+ left: 0;
+ width: 0;
+ bottom: -5.5px;
+ height: 3px;
+ background-color: white;
+ transition: width 02s ease;
+}
+.secheadings h2:hover::after{
+  width: 100%;
+}
+.secheadings h2:hover{
+  transform: scale(1.1);
+}
+.firheading{
+  text-align: center;
+}
+.firheading h1{
+  font-family:Reggae One,sans-serif;
+  padding-top: 50px;
+  font-size: 55px;
+  color: white;
+}
+.firheading p{
+  font-family:Reggae One,sans-serif;
+  padding-top: 50px;
+  font-size: 25px;
+  color: white;
+}
+.slider-wrapper{
+  position: relative;
+}
+.slider{
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  align-items: stretch;
+  scroll-snap-type: x mandatory;
+scroll-snap-align: y none;
+
+}
+.card{
+  min-width: 300px;
+  border-radius: 8px;
+  background-color: black;
+  
+}
+.card img{
+  width: 100%;
+  height: 450px;
+  border-radius: 8px;
+  object-fit: cover;
+  scroll-snap-align: start;
+  transition: transform 0.3s ease;
+}
+.slider::-webkit-scrollbar{
+  display: none;
+}
+.card :hover {
+  transform: scale(1.08);
+}
+.row1{
+  
+}
+.row1 img{
+width: 50%;
+height: 450px;
+object-fit: cover;
+}
+.row1text{
+  width: 50%;
+  height: 450px;
+  font-size: 17px;
+  color: white;
+  font-family:Reggae One,sans-serif;
+}
